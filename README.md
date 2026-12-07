@@ -380,3 +380,26 @@ The existence check initially returned `true` while deletion was pending, then r
 
 Azure App Service · Azure Monitor · Log Analytics · KQL · Bicep · Infrastructure as Code · Azure CLI · PowerShell · Regional quota troubleshooting · Support escalation · Application deployment and rollback · HTTP diagnostics · Root cause analysis · Cost-aware resource cleanup
 
+## Post-Incident Update — Microsoft Support Resolution
+
+**Date:** December 7, 2026
+
+Microsoft Azure Support confirmed fulfillment of the
+quota increase request following the B1 App Service
+deployment failure.
+
+- Service: Azure App Service
+- SKU: Basic B1
+- Region: Central US
+- Previous quota: 0
+- Approved quota: 1
+- Support status: Request fulfilled
+- Independent validation: Pending
+
+### Microsoft Support Confirmation
+
+![Microsoft Support Quota Approval](screenshots/IMG_0286.jpeg)
+
+This update demonstrates real-world infrastructure
+troubleshooting, vendor escalation, Azure quota
+management, and remediation documentation.
